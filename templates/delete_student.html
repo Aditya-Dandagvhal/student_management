@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Student</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="main">
+
+    <h1>Delete Student</h1>
+
+    <div class="form-container">
+
+        <form method="POST">
+
+            <input type="number" name="student_id" placeholder="Enter Student ID" required>
+
+            <button class="btn" type="submit">
+                Delete Student
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h1>📊 Dashboard</h1>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Add Student</h3>
+        <p>Register new students</p>
+        <a href="/add">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Marks</h3>
+        <p>Manage student marks</p>
+        <a href="/add_marks">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Attendance</h3>
+        <p>Track attendance</p>
+        <a href="/add_attendance">Open</a>
+    </div>
+
+    <div class="card">
+        <h3>Reports</h3>
+        <p>View full data</p>
+        <a href="/full">Open</a>
+    </div>
+
+    <div class="card">
+    <h3>Delete Student</h3>
+    <p>Remove student record</p>
+    <a href="/delete_by_id">Open</a>
+</div>
+
+</div>
+
+{% endblock %}

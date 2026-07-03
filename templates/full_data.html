@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Full Report</h2>
+
+<table>
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Roll</th>
+    <th>Course</th>
+    <th>Age</th>
+    <th>Subject</th>
+    <th>Marks</th>
+    <th>Attendance</th>
+</tr>
+
+{% for row in data %}
+<tr>
+    <td>{{ row[0] }}</td>
+    <td>{{ row[1] }}</td>
+    <td>{{ row[2] }}</td>
+    <td>{{ row[3] }}</td>
+    <td>{{ row[4] }}</td>
+
+    <td>{{ row[5] or '-' }}</td>
+    <td>{{ row[6] or '-' }}</td>
+
+    <td>{{ row[7] or 0 }}/{{ row[8] or 0 }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

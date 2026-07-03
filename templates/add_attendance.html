@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2>Add Attendance</h2>
+
+    <form method="POST">
+        <input type="number" name="student_id" placeholder="Student ID" required>
+        <input type="number" name="total" placeholder="Total Classes" required>
+        <input type="number" name="attended" placeholder="Attended Classes" required>
+
+        <button type="submit">Add Attendance</button>
+    </form>
+</div>
+
+{% endblock %}

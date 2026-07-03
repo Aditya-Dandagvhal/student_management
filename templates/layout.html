@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>📘 SMS</h2>
+    <a href="/">Dashboard</a>
+    <a href="/add">Add Student</a>
+    <a href="/add_marks">Add Marks</a>
+    <a href="/add_attendance">Attendance</a>
+    <a href="/full">Reports</a>
+</div>
+
+<div class="main">
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

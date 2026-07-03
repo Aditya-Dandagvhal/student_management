@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<div class="card p-3 shadow">
+    <h5>Total Students</h5>
+    <p>{{ total_students }}</p>
+</div>
+
+<a href="/students" class="btn btn-primary mt-3">View Students</a>
+
+{% endblock %}
